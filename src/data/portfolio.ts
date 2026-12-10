@@ -60,7 +60,7 @@ export const portfolioData = {
     heroHeadline: 'Building ideas into digital experiences.',
     heroSupport:
       "I'm Raj Tivari — a CSE student, aspiring full-stack developer, and creative builder exploring the intersection of software, design, and entrepreneurship.",
-    portraitUrl: '/images/raj-portrait.png',
+    portraitUrl: 'images/raj-portrait.png',
     identities: [
       'Aspiring Full-Stack Developer',
       'Future SaaS Founder',
@@ -89,7 +89,7 @@ export const portfolioData = {
       headline: 'Turning complex problems into structured, readable software.',
       description:
         'From C and C++ fundamentals to full-stack TypeScript and Python APIs, I enjoy breaking down ambiguous problems, debugging edge cases, and writing code that stays dependable.',
-      portraitUrl: '/images/programmer.png',
+      portraitUrl: 'images/programmer.png',
       portraitAlt: 'Illustrated portrait of Raj Tivari holding a mechanical keyboard with floating code and terminal windows',
       codeSnippet: [
         'const build = async (idea: Idea) => {',
@@ -108,7 +108,7 @@ export const portfolioData = {
       headline: 'Always asking how systems work under the hood.',
       description:
         'Beyond coursework, I experiment with AI-assisted workflows, browser-side processing, Linux environments, and unfamiliar architectures — treating every side project as a lab for learning.',
-      portraitUrl: '/images/explorer.png',
+      portraitUrl: 'images/explorer.png',
       portraitAlt: 'Illustrated portrait of Raj Tivari inspecting a 3D wireframe hologram with a magnifying glass',
       experiments: [
         { tag: 'AI WORKFLOWS', label: 'Citation & claim verification pipelines' },
@@ -124,7 +124,7 @@ export const portfolioData = {
       headline: 'Shaping ideas into tactile, memorable digital products.',
       description:
         'Great software is equal parts engineering and taste. I sketch interfaces, refine typography and motion choreography, and think like a builder who wants products to feel intentional.',
-      portraitUrl: '/images/creator.png',
+      portraitUrl: 'images/creator.png',
       portraitAlt: 'Illustrated portrait of Raj Tivari sketching UI wireframes in a notebook',
       paletteSwatches: ['#EE3B16', '#F6F0E4', '#14110F', '#C7BEB0'],
       principles: ['Expressive Type', 'Tactile Motion', 'Product Thinking', 'Editorial Craft'],
@@ -137,7 +137,7 @@ export const portfolioData = {
       eyebrow: 'crafted by curiosity',
       wordTop: 'CREATIVE',
       wordBottom: 'DEVELOPER',
-      portraitUrl: '/images/persona-creative.png',
+      portraitUrl: 'images/persona-creative.png',
       portraitAlt: 'Raj Tivari seated with laptop and code doodles',
       tags: ['React & TypeScript', 'Editorial UI', 'GSAP Motion', 'Practical Ideas'],
       surface: 'cream',
@@ -147,7 +147,7 @@ export const portfolioData = {
       eyebrow: 'learning by shipping',
       wordTop: 'FULL-STACK',
       wordBottom: 'BUILDER',
-      portraitUrl: '/images/persona-fullstack.png',
+      portraitUrl: 'images/persona-fullstack.png',
       portraitAlt: 'Raj Tivari interacting with code, database, and server architecture',
       tags: ['Node.js & Express', 'MongoDB & Postgres', 'REST APIs', 'Clean Systems'],
       surface: 'vermilion',
@@ -157,7 +157,7 @@ export const portfolioData = {
       eyebrow: 'ideas into products',
       wordTop: 'SAAS',
       wordBottom: 'EXPLORER',
-      portraitUrl: '/images/persona-saas.png',
+      portraitUrl: 'images/persona-saas.png',
       portraitAlt: 'Raj Tivari presenting SaaS product metrics and launch cube',
       tags: ['Product Thinking', 'Browser Utilities', 'AI Workflows', 'CSE Engineering'],
       surface: 'cream',
@@ -167,7 +167,7 @@ export const portfolioData = {
       eyebrow: 'precision & play',
       wordTop: 'GAMER',
       wordBottom: 'MINDSET',
-      portraitUrl: '/images/persona-gamer.png',
+      portraitUrl: 'images/persona-gamer.png',
       portraitAlt: 'Raj Tivari wearing gaming headphones and holding a controller',
       tags: ['Quick Reflexes', 'Systems Strategy', 'Creative Flow', 'Off-Hours Play'],
       surface: 'vermilion',
