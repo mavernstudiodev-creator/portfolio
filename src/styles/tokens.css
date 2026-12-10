@@ -1,0 +1,32 @@
+:root {
+  /* Core Editorial Palette */
+  --vermilion: #EE3B16;
+  --vermilion-deep: #C92C0B;
+  --vermilion-soft: rgba(238, 59, 22, 0.12);
+  --cream: #F6F0E4;
+  --cream-bright: #FBF7EF;
+  --cream-dim: #EAE1D0;
+  --ink: #14110F;
+  --ink-soft: #4F4842;
+  --paper-ash: #C7BEB0;
+  --border-ink: rgba(20, 17, 15, 0.14);
+  --border-cream: rgba(246, 240, 228, 0.25);
+
+  /* Typography */
+  --font-display: 'Archivo Black', Impact, system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-script: 'Caveat', cursive;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1360px;
+  --gutter: clamp(20px, 4vw, 56px);
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-paper: cubic-bezier(0.7, 0, 0.2, 1);
+}
