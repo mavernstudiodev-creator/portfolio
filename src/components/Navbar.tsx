@@ -22,6 +22,17 @@ export function Navbar({ visible, onNavigate }: NavbarProps) {
   }, []);
 
   useEffect(() => {
+    if (resumeModalOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [resumeModalOpen]);
+
+  useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         if (menuOpen) setMenuOpen(false);
